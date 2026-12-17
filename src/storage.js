@@ -16,6 +16,9 @@ async function ensureFile() {
 async function readAll() {
     await ensureFile();
     const raw = await fs.readFile(DATA_FILE, "utf-8");
+    if (!raw.trim()) {
+        return [];
+    }
     return JSON.parse(raw);
 }
 
