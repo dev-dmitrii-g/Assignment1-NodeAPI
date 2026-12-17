@@ -1,0 +1,47 @@
+[
+    {
+        "id": "a05b0b34-9f3f-4b82-85d4-919838398327",
+        "title": "WEB Technologies 2",
+        "instructor": "Kassymov Daniyar",
+        "level": "intermediate",
+        "credits": 5,
+        "createdAt": "2026-12-17T16:08:14.141Z",
+        "updatedAt": "2026-12-17T16:08:14.141Z"
+    },
+    {
+        "id": "579666b5-ea8f-4f23-b4fa-1710da63237b",
+        "title": "Computational Mathematics",
+        "instructor": "Kassymbayev Azim",
+        "level": "advanced",
+        "credits": 5,
+        "createdAt": "2026-12-17T16:09:04.750Z",
+        "updatedAt": "2026-12-17T16:09:04.750Z"
+    },
+    {
+        "id": "48ccf66f-95cd-45e0-9110-2c717f26846b",
+        "title": "Advanced Programming 1",
+        "instructor": "Kazbekova Diana",
+        "level": "advanced",
+        "credits": 5,
+        "createdAt": "2026-12-17T16:09:28.272Z",
+        "updatedAt": "2026-12-17T16:09:28.272Z"
+    },
+    {
+        "id": "75af3fc7-a55d-4edc-a41c-e0cafc992503",
+        "title": "Storage Systems",
+        "instructor": "Nurgaliyev Kenzhegali",
+        "level": "beginner",
+        "credits": 5,
+        "createdAt": "2026-12-17T16:09:51.578Z",
+        "updatedAt": "2026-12-17T16:09:51.578Z"
+    },
+    {
+        "id": "621dff15-59ef-4ac8-bb7a-9b33c76de203",
+        "title": "Kazakh Language 2",
+        "instructor": "Abdirov Orken",
+        "level": "intermediate",
+        "credits": 5,
+        "createdAt": "2026-12-17T16:11:39.665Z",
+        "updatedAt": "2026-12-17T16:11:39.665Z"
+    }
+]
