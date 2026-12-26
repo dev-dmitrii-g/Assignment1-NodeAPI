@@ -1,4 +1,4 @@
-# Assignment 1
+# Assignment 2
 
 **Name:** Dmitriy Gagarin
 
@@ -38,4 +38,4 @@ By default, the server listens on `process.env.PORT` or `3000`: `https://127.0.0
 
 # AI Usage Statement
 
-I used **Gemini** to help with project structure, drafting validation logic, and postman collection JSON. Also it was used to further learn the lecture materials.
+I used **Gemini** to research the documentation for express.
